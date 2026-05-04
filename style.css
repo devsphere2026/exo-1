@@ -1,0 +1,81 @@
+/*=============== variable ===============*/
+:root{
+    --header-height: 3.5rem;
+    
+    /*=============== couleurs ===============*/
+    --first-color: hsl(118, 52%, 24%);
+    --second-color: hsl(44, 84%, 57%);
+    --body-color: hsl(40, 50%, 88%);
+    --title-color: hsl(118, 52%, 24%);
+    --text-color: hsl(170, 4%, 27%);
+    --white-color: hsl(0, 0%, 100%);
+    --dark-color: hsl(114, 71%, 15%);
+    --black-color: hsl(0, 0%, 5%);
+
+    /*=============== font & tipographie ===============*/
+    --title-font: "Montserrat", sans-serif;
+    --text-font: "Roboto", sans-serif;
+    --biggest-font-size: 4.5rem;
+    --big-font-size: 2.5rem;
+    --h1-font-size: 1.5rem;
+    --h2-font-size: 1.25rem;
+    --h3-font-size: 1rem;
+    --normal-font-size: .938rem;
+    --small-font-size: .813rem;
+
+    /*=============== font weight ===============*/
+    --font-regular: 400;
+    --font-semi-bold: 600;
+    --font-bold: 900;
+
+    /*=============== z-index ===============*/
+    --z-tooltip: 10;
+    --z-fixed: 100;
+}
+
+/*=============== style global ===============*/
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    transition: all 0.4s linear;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body,
+input,
+button{
+    font-family: var(--text-font);
+    font-size: var(--normal-font-size);
+}
+
+ul{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+button,
+input,
+textarea{
+    border: none;
+    outline: none;
+}
+
+h1, h2,
+h3, h4{
+    font-family: var(--title-font);
+    font-weight: var(--font-bold);
+    line-height: 110%;
+}
+
+section{
+    padding: 5rem 4rem;
+    min-height: 100vh;
+    width: 100%;
+}
